@@ -1,0 +1,58 @@
+// Simple addition 
+x := 10
+y := 20
+result := x+y
+
+// Division
+
+num := 100
+result := num/2
+error_trigger := num/0
+
+
+// Factorial
+
+n := 5
+result := 1
+counter := 1
+
+while counter <= n do {
+    result := result * counter;
+    counter := counter + 1;
+}
+
+// Fibonnacci
+
+n := 7
+
+a := 0
+b := 1
+counter := 0
+
+while counter < n do {
+    temp := a + b;
+    a := b;
+    b := temp;
+    counter := counter + 1;
+}
+result := a
+
+// Language specific: Showing class 
+
+class Player {
+    health
+    power
+
+    method inc_power(){
+        power := this.power+1 
+    }
+}
+
+newObi player1 := Player
+newObj player2 := Player
+
+player1.health := 100
+player1.power := 20
+
+player2.health := 150
+player2.power := 30

@@ -1,2 +1,42 @@
-# IMP_extension
-Extending IMP with OO
+
+<!-- ROOLz_IMP: An extended imperative langauge  -->
+
+<!-- Defining a new class -->
+
+class class_name{
+    attribute_name1 
+    attribute_name2
+
+    method method_name(){
+        method_body()
+    }
+}
+
+<!-- Inherit class  -->
+class class_name2 inherit class_name1{
+    attribute_name1 
+    attribute_name2
+
+    method method_name(){
+        method_body()
+    }
+}
+
+<!-- Instantiating an object, with unique names -->
+
+newObj object_name := class_name
+
+<!-- Creating a method -->
+
+method method_name1 (){
+    //method_body
+}
+
+<!-- Method calling -->
+obj.method_name1
+
+<!-- Assing an attribute -->
+obj.attribute_name1 := attribute_val
+
+<!-- Access an attribute -->
+obj.attribute_name1
